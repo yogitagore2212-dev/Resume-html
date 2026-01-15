@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Resume - Yogita Gore</title>
+
+<!-- 
+  CSS is kept internal as per assignment requirement.
+  Styling remains same across browsers (Chrome, Edge, Firefox).
+-->
+<style>
+    body {
+        font-family: "Times New Roman", serif;
+        background: #ffffff;
+        margin: 0;
+        padding: 20px;
+        color: #000;
+        font-size: 15px;
+    }
+    .profile-photo {
+    width: 80px;
+    height: 80px;
+    border: 2px solid #000;
+    object-fit: cover;   /* image fits nicely */
+}
+
+    .resume {
+        max-width: 800px;
+        margin: auto;
+    }
+
+  header {
+    display: flex;
+    justify-content: space-between; /* name left, photo right */
+    align-items: flex-start;        /* aligns content to top-left */
+    text-align: left;
+
+}
+    nav {
+        background: #f2f2f2;
+        padding: 6px;
+        margin: 10px 0;
+        border: 1px solid #ccc;
+    }
+
+    nav a {
+        margin-right: 12px;
+        text-decoration: none;
+        font-weight: bold;
+        color: #000;
+    }
+
+    nav a:hover {
+        text-decoration: underline;
+    }
+
+    .section-title {
+        background: #e0e0e0;
+        border: 1px solid #b5b5b5;
+        font-weight: bold;
+        padding: 4px 8px;
+        margin: 15px 0 8px;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 8px 0;
+    }
+
+    table, th, td {
+        border: 1px solid #000;
+    }
+
+    th, td {
+        padding: 5px;
+        text-align: left;
+    }
+
+    ul {
+        margin-left: 20px;
+    }
+
+    .details-table td:first-child {
+        width: 200px;
+        font-weight: bold;
+    }
+
+    footer {
+        margin-top: 20px;
+        text-align: center;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="resume">
+
+<!-- 
+  HEADER is a semantic element.
+  It clearly defines introductory content such as name and contact details.
+-->
+<header>
+    <div>
+        <r1><h2>YOGITA DEVBA GORE</h2></r1>
+        <p>B.Sc. in Information Technology</p>
+        <p>Phone: +91 9372674205</p>
+        <p>Email: yogitagore2212@gmail.com</p>
+    </div>
+
+    <img src="c:\Users\DELL\Downloads\WhatsApp Image 2026-01-15 at 4.19.07 PM.jpeg" alt="Profile Photo" class="profile-photo">
+    </div>
+
+</header>
+
+<!-- 
+  NAV is used instead of div because it represents navigation links.
+  Anchor links allow internal navigation within the same page.
+-->
+<nav>
+    <a href="#objective">Objective</a>
+    <a href="#education">Education</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#personal">Personal Details</a>
+</nav>
+
+<!-- 
+  SECTION is used to group related content.
+  Each section has an id so anchor links can jump here.
+-->
+<section id="objective">
+    <div class="section-title">OBJECTIVE :</div>
+    <p>
+        Seeking a position where Professional Attitude, Past Education and Experience
+        Background will enable me to define new opportunities for Profitable Corporation
+        Growth and Profession development.
+    </p>
+</section>
+
+<section id="education">
+    <div class="section-title">
+        EDUCATIONAL QUALIFICATION : Bachelor Of Science in Information Technology
+    </div>
+
+    <p><b>Course</b> – Bachelor of Science in I.T.</p>
+    <p><b>Institute</b> – Kirti M. Doongursee College of Arts, Commerce & Science</p>
+    <p><b>University</b> – Mumbai University</p>
+    <p><b>Board</b> – Maharashtra Board</p>
+
+    <table>
+        <tr>
+            <th>Examination</th>
+            <th>Year</th>
+            <th>Institution</th>
+            <th>Performance</th>
+        </tr>
+        <tr>
+            <td>SSC</td>
+            <td>2021</td>
+            <td>Maharashtra Board</td>
+            <td>77.60%</td>
+        </tr>
+        <tr>
+            <td>HSC</td>
+            <td>2023</td>
+            <td>Maharashtra Board</td>
+            <td>47.17%</td>
+        </tr>
+    </table>
+
+    <p>F.Y. BSc.IT – Passed with CGPA - 6.13</p>
+    <p>S.Y. BSc.IT – Passed with CGPA – 6.86</p>
+</section>
+
+<section id="certifications">
+    <div class="section-title">CERTIFICATIONS :</div>
+    <ul>
+        <li>IBM powered AI & ML Course</li>
+    </ul>
+</section>
+
+<section id="skills">
+    <div class="section-title">SKILLS :</div>
+    <ul>
+        <li>Programming Languages: C, C++, Java, Python, R, PHP, JavaScript, Dart</li>
+        <li>Database Management: ADBMS, PL/SQL</li>
+        <li>Web Development: HTML, CSS, JavaScript, Flutter</li>
+        <li>Operating Systems: Linux</li>
+    </ul>
+</section>
+
+<section id="projects">
+    <div class="section-title">PROJECTS :</div>
+    <p>IBM Project for AIML – Using Generative AI</p>
+    <p>Bank Management System Dashboard on Power BI</p>
+</section>
+
+<section id="personal">
+    <div class="section-title">PERSONAL DETAILS :</div>
+    <table class="details-table">
+        <tr><td>Date of Birth</td><td>22 December 2004</td></tr>
+        <tr><td>Gender</td><td>Female</td></tr>
+        <tr><td>Nationality</td><td>Indian</td></tr>
+        <tr><td>Languages Known</td><td>English, Marathi, Hindi</td></tr>
+    </table>
+</section>
+
+<!-- 
+  FOOTER is used for declaration and closing information.
+  This improves document structure and accessibility.
+-->
+     <!-- DECLARATION -->
+    <div class="section-title">DECLARATION</div>
+    <p class="declaration">
+        I hereby declare that the information provided is correct to best of my knowledge
+        and the references will be shown if required.
+    </p>
+
+    <p>Date :</p>
+    <p>Place :</p>
+
+    <div class="signature">(Yogita Devba Gore)</div>
+
+</div>
+
+</body>
+</html>
